@@ -1,3 +1,3 @@
 print("Hello Environmental Data Science") 
-print("my first repository") 
+print("Learning Git and GitHub") 
 print("My first repository") 
